@@ -1,0 +1,129 @@
+*{
+    box-sizing: border-box;
+}
+
+
+body
+{
+    font-family: 'roboto', sans-serif;
+    margin: 0;
+    background-color: rgb(229, 227, 227);
+}
+
+.navprincipal{
+    max-width: 1300px;
+    margin: 0 auto !important;
+}
+
+h1{font-size: 3.5em;}
+h2{font-size: 2.7em;}
+h3{font-size: 2em;}
+p{font-size: 1.25em;}
+ul{list-style: circle;}
+li{font-size: 1.25em;}
+
+
+
+.divBotonBanner{
+    margin-top: 3em;
+}
+.botonBanner{
+    background-color: rgb(32, 52, 111);
+    color: white;
+    font-size: 1.5em;
+    font-weight: bold;
+    padding: 10px 30px;
+    box-shadow: 2px 2px 10px black;
+}
+
+.botonBanner:hover{
+    background-color: rgb(76, 76, 164);
+}   
+
+
+.container{
+    max-width: 1400px;
+    margin: auto;
+}
+
+
+header{
+    background-color: rgb(245, 245, 245);
+}
+
+p.logo{
+    margin: 0;
+    padding: 25px 30px;
+    font-weight: bold;
+    color: rgb(44, 44, 144);
+    font-size: 1.6em;
+
+}
+
+header.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+header nav{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding: 1em;
+}
+
+header a{
+    padding: 5px 12px;
+    text-decoration: none;
+    font-weight: bold;
+    color: rgb(32, 52, 111);
+}
+
+header a:hover{
+    color: black;
+}
+
+
+#BannerInicio {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    flex-direction: column;
+    height: 90vh;
+    color: white;
+    background-image: 
+        linear-gradient(
+            0deg, 
+            rgba(0, 0, 0, 0.5), 
+            rgba(0, 0, 0, 0.5)
+        ), 
+        url("/imagenes/jubiladosfirma.jpg");
+    background-size: cover; /* para que la imagen ocupe todo el banner */
+    background-position: center; /* para centrar la imagen */
+}
+
+.AreasPractica{
+    margin-top: 3em;
+    background-color: white;
+    text-align: center;
+}
+
+.AreasPractica section{
+    background-color: white;
+}
+
+.divSeccionCartas{
+    max-width: 1300px;
+    margin: auto;
+    gap: 3em;
+    display: flex;
+    flex-direction: column;
+}
+
+.cartaFlex{
+    display: flex;
+    justify-content: space-between;
+}
